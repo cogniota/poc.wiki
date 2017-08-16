@@ -14,6 +14,17 @@ Furthermore, IOTA team has plans to implement smart contract. This feature will 
 
 Having the message transmission protocol MAM, IOTA tangle can be used as the underlying infrastructure for sharing different kinds of resources that nodes have, including but not limited to storage capacities, and processing power resources.
 
-*Cogniota* team has a vision of internet of things economy as 
+*Cogniota* team has a vision of internet of things economy as highly human independent economy that build  
 
-== Roadmap  
+== Roadmap 
+=== POC pitch presentation
+
+=== Cogniota protocols implementation
+
+To make the *Cogniota* real we have to implement a stack of high-level protocols. At the moment we suppose that that a big part of these protocols will be using the existing low level IOTA tangle protocols like MAM.   
+
+==== Services exchange protocols
+==== Data exchange protocols
+
+
+=== Prototype of AI ruled economy of things
