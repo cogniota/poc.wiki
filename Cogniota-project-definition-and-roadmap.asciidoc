@@ -1,1 +1,4 @@
-Welcome to the poc wiki!
+Cogniota project is intended to create a high level abstraction services empowered with machine learning, over IOTA tangle network.
+
+Starting from here and afterwards, when speaking about the economy of internet of things (IoT), we assume the availability of infrastructure that allows to perform elementary financial transactions. So is IOTA tangle.    
+ 
