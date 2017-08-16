@@ -1,3 +1,5 @@
+== Project definition
+
 *Cogniota* project is intended to create a high level abstraction services empowered with machine learning that operates over IOTA tangle network.
 
 *Cogniota* is tightly related with notions of internet of things economy (IoTE) and machine learning. 
@@ -11,3 +13,7 @@ At the moment IOTA tangle allows:
 Furthermore, IOTA team has plans to implement smart contract. This feature will turn IOTA tangle into a full-fledged tool for creating the economy of things.
 
 Having the message transmission protocol MAM, IOTA tangle can be used as the underlying infrastructure for sharing different kinds of resources that nodes have, including but not limited to storage capacities, and processing power resources.
+
+*Cogniota* team has a vision of internet of things economy as 
+
+== Roadmap  
