@@ -1,0 +1,8 @@
+= Cogniota protocols
+
+== Concept description
+Every node of the IOTA tangle, apart from being the fraction of the network, has resources that it can share with another nodes to provide additional services. Among those resources, storage space and processing power are the most valuable. To make those resources easily available for all nodes of the network we devise a stack of protocols.
+
+=== Service registration protocol.
+
+ 
