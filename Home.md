@@ -1,1 +1,1 @@
-Welcome to the poc wiki!
+This is a *Cogniota* wiki.
