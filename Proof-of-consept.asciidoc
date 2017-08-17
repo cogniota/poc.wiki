@@ -2,21 +2,21 @@
 
 Pitch for IOTA machine learning as a service POC
 
-=== Background story
-'''
+== Background story
+
 Near future. +
 Streets of the cities are full of self-driving electric cars and trucks. Automatic self-service stores,
 warehouses, and drop-points are scattered all over the human habitation zones. All of them are parts of the big consume-supply infrastructure that makes life of the planet Earth habitants more comfortable.
 Although this infrastructure is highly complicated, it perfectly functions without any human intervention. Moreover, it has its own economy which allows every smart device being the part of this network to sell and buy any goods and services.
 Today, this future is becoming real with the emerging of IOTA tangle that combines secure distributed ledger, own currency, transactions without fees, message protocol and smart contracts.
 
-=== POC details
-'''
+== POC details
+
 The corner stone of any supply-chain workflow is the resolution of the travelling salesman problem (TSP). Concretely, we want to concentrate on its extended variant that takes into account dynamically changing environment - dynamic travelling salesman problem (DTSP). These problems are proved to be NP full with O(n!). So we have to engage a lot of processing power to resolve this problem.
 At the POC we are planning to present the way we are going to cope with DTSP problem to build effective supply chain logistic solution based on the IOTA tangle infrastructure and distributed machine learning services. Also we are going to present a protocol that allows to make requests and advertise services on the IOTA tangle network.
 
-=== POC scenario
-'''
+== POC scenario
+
 We are planning to simulate the supply-chain scenario from the background story.
 Let’s consider the following situation. Automatic store has to replenish its stocks. It makes a request to
 any available self-driving truck, communicates with it all necessary delivery details; time schedule, stock list, fee, and finally signs smart contract. Our self-driving truck receives several such requests from different stores.
