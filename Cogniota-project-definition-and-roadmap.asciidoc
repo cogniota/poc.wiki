@@ -19,12 +19,11 @@ Having the message transmission protocol MAM, IOTA tangle can be used as the und
 == Roadmap 
 === POC pitch presentation
 
+
 === Cogniota protocols implementation
 
 To make the *Cogniota* real we have to implement a stack of high-level protocols. At the moment we suppose that that a big part of these protocols will be using the existing low level IOTA tangle protocols like MAM.   
 
 ==== Services exchange protocols
 ==== Data exchange protocols
-
-
 === Prototype of AI ruled economy of things
