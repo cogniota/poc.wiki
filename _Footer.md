@@ -1,0 +1,1 @@
+https://github.com/cogniota/poc/wiki/Cogniota-project-definition-and-roadmap[Home]
