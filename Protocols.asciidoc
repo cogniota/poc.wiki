@@ -5,4 +5,11 @@ Every node of the IOTA tangle, apart from being the fraction of the network, has
 
 === Service registration protocol.
 
+Register services the node offers. For every service the node should present the following information.
+[service list]
+1. Service type.
+2. Service name.
+3. Service parameters.
+4. Service fee.
+
  
