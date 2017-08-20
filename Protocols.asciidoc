@@ -5,18 +5,28 @@ Every node of the IOTA tangle, apart from being the fraction of the network, has
 
 == Cogniota protocols stack
 
-We assume that the stack works over IOTA Masked Authentication Protocol (MAM), IOTA eXtension Interface(IXI) and can use ledger storage capacities.
-image::https://github.com/cogniota/poc/blob/master/wiki/pics/Cogniota_protocols_stack.png[Protocols_stack, 600, 450]
+We assume that the stack works over IOTA Masked Authentication Messaging (MAM), IOTA eXtension Interface(IXI) and can use ledger storage capacities.
+
+*Cogniota protocol stack blueprint* 
+
+image::https://github.com/cogniota/poc/blob/master/wiki/pics/Cogniota_protocols_stack.png[Protocols_stack, 450,200]
 
 === Cogniota service registration protocol.
 
-Register services the node offers. For every service the node should present the following information.
+Registers and updates services the node offers. Every node that wants to present services should implement this protocol. For every service the node should present the following information.
 [service list]
 1. Service type.
 2. Service name.
 3. Service parameters.
 4. Service fee.
 
-image::https://github.com/cogniota/poc/blob/master/wiki/pics/Service_regestration_protocol[Protocol, 600, 450]
+image::https://github.com/cogniota/poc/blob/master/wiki/pics/CSRP.png[Protocol, 600, 450]
+
+=== Cogniota service discovery protocol
+
+Gets list and data of available services on the IOTA network. Every node that wants to use *Cogniota* services should implement this protocol.
+
+image::https://github.com/cogniota/poc/blob/master/wiki/pics/CSDP.png[Protocol, 600, 450]
+
 
  
