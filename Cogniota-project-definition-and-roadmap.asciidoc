@@ -9,12 +9,13 @@ At the moment IOTA tangle allows to:
 
 1. Make fee free transactions between nodes.
 2. Exchange messages between nodes using MAM.
+3. Implement own extensions using IOTA eXtension Interface(IXI).
 
 Furthermore, IOTA team has plans to implement smart contract. This feature will turn IOTA tangle into a full-fledged tool for creating the economy of things.
 
-Having the message transmission protocol MAM, IOTA tangle can be used as the underlying infrastructure for sharing different kinds of resources that nodes have, including but not limited to storage capacities, and processing power resources.
+Having the masked authenticated messaging MAM and IXI, IOTA tangle can be used as the underlying infrastructure for sharing different kinds of resources that nodes have, including but not limited to storage capacities, and processing power resources.
 
-*Cogniota* team has a vision of internet of things economy as highly human independent economy that build  
+*Cogniota* team has a vision of internet of things economy as highly human independent economy that operates almost without human intervention.  
 
 == Roadmap 
 === POC pitch presentation
@@ -26,11 +27,7 @@ The full detail of *Cogniota* POC can be found here https://github.com/cogniota/
 
 To make the *Cogniota* real, we have to implement a stack of high-level protocols. At the moment we suppose that a big part of these protocols will be using the existing low level IOTA tangle protocols like MAM.   
 
-==== Service registration/exchange/request protocols
-This protocol allows every node on IOTA tangle register itself as a service provider node. After registration, service provider node announce what kind of services it can provide and at what fee.
-
-==== Data exchange protocols
-==== Data processing distribution protocol
+The overall description of the *Cogniota* protocol stack can be found https://github.com/cogniota/poc/wiki/Protocols[here] +   
 
 === Prototype of AI ruled economy of things
 One of the main
