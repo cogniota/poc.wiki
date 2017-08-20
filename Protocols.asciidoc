@@ -12,6 +12,6 @@ Register services the node offers. For every service the node should present the
 3. Service parameters.
 4. Service fee.
 
-image::https://github.com/cogniota/poc/blob/master/wiki/pics/Service_regestration_protocol[Protocol, 500, 450]
+image::https://github.com/cogniota/poc/blob/master/wiki/pics/Service_regestration_protocol[Protocol, 600, 450]
 
  
