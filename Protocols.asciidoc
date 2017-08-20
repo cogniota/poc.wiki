@@ -6,6 +6,7 @@ Every node of the IOTA tangle, apart from being the fraction of the network, has
 == Cogniota protocols stack
 
 We assume that the stack works over IOTA Masked Authentication Protocol (MAM), IOTA eXtension Interface(IXI) and can use ledger storage capacities.
+image::https://github.com/cogniota/poc/blob/master/wiki/pics/Cogniota_protocols_stack.png[Protocols_stack, 600, 450]
 
 === Cogniota service registration protocol.
 
