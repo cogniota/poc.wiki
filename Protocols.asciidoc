@@ -28,8 +28,8 @@ Gets list and data of available services on the IOTA network. Every node that wa
 
 image::https://github.com/cogniota/poc/blob/master/wiki/pics/CSDP.png[Protocol, 600, 450]
 
-=== Cogniota resource distribution protocol
+=== Cogniota resource and data distribution protocol
 
-This protocol is intended to distribute tasks and services among nodes. 
+This protocol is intended to distribute tasks and services among nodes. Let's consider situation when two different nodes with GPU have to work on the one task with the common set of data. In this case they should distribute the task and data among each other. This protocol works over yet realised solutions such as kubernets and tensorflow serving.
 
  
