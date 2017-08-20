@@ -13,7 +13,7 @@ image::https://github.com/cogniota/poc/blob/master/wiki/pics/Cogniota_protocols_
 
 === Cogniota service registration protocol.
 
-Registers and updates services the node offers. Every node that wants to present services should implement this protocol. For every service the node should present the following information.
+Registers and updates services the node offers. Every node that wants to provide services on *Cogniota* should implement this protocol. For every service the node should present the following information.
 [service list]
 1. Service type.
 2. Service name.
@@ -28,5 +28,8 @@ Gets list and data of available services on the IOTA network. Every node that wa
 
 image::https://github.com/cogniota/poc/blob/master/wiki/pics/CSDP.png[Protocol, 600, 450]
 
+=== Cogniota resource distribution protocol
+
+This protocol is intended to distribute tasks and services among nodes. 
 
  
