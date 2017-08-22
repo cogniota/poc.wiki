@@ -1,1 +1,36 @@
-This is a *Cogniota* wiki.
+== Project definition
+
+*Cogniota* project is intended to create a high level abstraction services empowered with machine learning that operates over IOTA tangle network.
+
+*Cogniota* is tightly related with notions of internet of things economy (IoTE) and machine learning. 
+Starting from here and afterwards, when speaking about the economy of internet of things, we assume the availability of infrastructure that allows to perform elementary financial transactions. So is IOTA tangle. 
+
+At the moment IOTA tangle allows to:
+
+1. Make fee free transactions between nodes.
+2. Exchange messages between nodes using MAM.
+3. Implement own extensions using IOTA eXtension Interface(IXI).
+
+Furthermore, IOTA team has plans to implement smart contract. This feature will turn IOTA tangle into a full-fledged tool for creating the economy of things.
+
+Having the masked authenticated messaging MAM and IXI, IOTA tangle can be used as the underlying infrastructure for sharing different kinds of resources that nodes have, including but not limited to storage capacities, and processing power resources.
+
+*Cogniota* team has a vision of internet of things economy as highly human independent economy that operates almost without human intervention.  
+
+== Roadmap 
+=== POC pitch presentation
+This is the first milestone of the roadmap where we are planning to present the real world use case of *Cogniota*. +
+The full detail of *Cogniota* POC can be found here https://github.com/cogniota/poc/wiki/Proof-of-consept[Cogniota POC pitch] +
+*Estimated delivery time of POC - first decade of september 2017* 
+
+=== Cogniota protocols stack implementation
+
+To make the *Cogniota* real, we have to implement a stack of high-level protocols. At the moment we suppose that a big part of these protocols will be using the existing low level IOTA tangle protocols like MAM.   
+
+The overall description of the *Cogniota* protocol stack can be found here https://github.com/cogniota/poc/wiki/Protocols[Cogniota protocols stack] +  
+*Estimated delivery time of Cogniota protocols stack - end of Q4 2017* 
+
+=== Prototype of AI ruled economy of things
+
+As it was said earlier, one of the main objective of *Cogniota*, aside from the sharing resources and providing machine learning services is the building of the optimal AI ruled economy. +
+*Estimated delivery time of Cogniota AI ruled economy of things - Q1 2018*
