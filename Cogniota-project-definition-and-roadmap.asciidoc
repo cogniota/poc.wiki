@@ -20,7 +20,7 @@ Having the masked authenticated messaging MAM and IXI, IOTA tangle can be used a
 == Roadmap 
 === POC pitch presentation
 This is the first milestone of the roadmap where we are planning to present the real world use case of *Cogniota*. +
-The full detail of *Cogniota* POC can be found here https://github.com/cogniota/poc/wiki/Proof-of-consept[Cogniota POC pitch] +
+The full detail of *Cogniota* POC can be found here https://github.com/cogniota/poc/wiki/Proof-of-concept[Cogniota POC pitch] +
 *Estimated delivery time of POC - first decade of september 2017* 
 
 === Cogniota protocols stack implementation
